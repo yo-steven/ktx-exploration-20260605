@@ -1,0 +1,10 @@
+{
+  "title": "AI Resources",
+  "defaultOpen": true,
+  "pages": [
+    "agent-quickstart",
+    "markdown-access",
+    "agent-instructions",
+    "prompt-recipes"
+  ]
+}
